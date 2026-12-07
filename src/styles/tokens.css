@@ -1,0 +1,54 @@
+/* IPTVHouse design tokens: light, WordPress-style business theme. Deep blue + warm orange, soft 4-8px corners. */
+:root {
+  --bg: #ffffff;
+  --bg-2: #f5f7fa;
+  --bg-3: #eaeff5;
+  --panel: #ffffff;
+  --panel-2: #f1f4f8;
+  --surface: #ffffff;
+  --surface-2: #f5f7fa;
+  --border: #dde3ea;
+  --border-strong: #c3ccd7;
+
+  --text: #1b2430;
+  --text-2: #3b4856;
+  --muted: #5a6877;
+
+  --c1: #1b4f8a;        /* deep blue */
+  --c1-deep: #143d6d;
+  --c2: #e8873a;        /* warm orange (fills only) */
+  --c3: #1b4f8a;
+  --c3-soft: #143d6d;
+  --ink: #1b2430;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #b3261e;
+  --warn: #8a5a00;
+
+  --grad: linear-gradient(var(--c1), var(--c1));
+  --grad-warm: linear-gradient(var(--c2), var(--c2));
+  --grad-text: linear-gradient(var(--c1), var(--c1));
+  --shadow: 0 6px 20px -10px rgba(20, 40, 70, 0.25);
+  --glow: 0 2px 6px rgba(20, 40, 70, 0.18);
+  --lift: 0 12px 28px -14px rgba(20, 40, 70, 0.3);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 4px;
+  --r: 6px;
+  --r-lg: 8px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.6s;
+  --dur-fast: 0.2s;
+
+  color-scheme: light;
+}
